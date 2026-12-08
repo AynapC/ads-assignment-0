@@ -6,7 +6,7 @@ def sum_even(numbers: list) -> int:
     i = 0
     Sum = 0
     while i < len(numbers):
-        if numbers[i] % 2 = 0:
+        if numbers[i] % 2 == 0:
             Sum += numbers[i]
         i+=1
     return Sum
@@ -29,7 +29,6 @@ class BankAccount:
             self.balance += amount
             return True
         return False
-            
 
     def withdraw(self, amount: float) -> bool:
         """Subtract amount from balance if 0 < amount <= balance and return True; otherwise return False."""
